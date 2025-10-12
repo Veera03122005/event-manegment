@@ -1,0 +1,9 @@
+simpy
+networkx
+numpy
+pandas
+scikit-learn
+xgboost
+streamlit
+plotly
+joblib
